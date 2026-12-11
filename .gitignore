@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.bak
+.xkit*
+_work/
+_reports/
